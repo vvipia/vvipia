@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:2563EB&height=200&section=header&text=Cheon%20Jong%20Won&fontSize=50&fontColor=FFFFFF&fontAlignY=40"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:2563EB&height=200&section=header&text=Jong%20Won&fontSize=50&fontColor=FFFFFF&fontAlignY=40"/>
 
 <h2>Backend Developer</h2>
 
