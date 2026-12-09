@@ -1,21 +1,61 @@
 <div align="center">
 
-### 🌱 Backend Newbie
+<!-- Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:2563EB&height=200&section=header&text=Cheon%20Jong%20Won&fontSize=50&fontColor=FFFFFF&fontAlignY=40"/>
 
-### 🛠 Tech Stacks
+<h2>Backend Developer</h2>
 
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<p>Building reliable backend systems.</p>
 
-### 📊 GitHub Stats
+<br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=vvipia&show_icons=true&theme=tokyonight"/>
+<!-- Tech Stacks -->
+<h2>🛠 Tech Stacks</h2>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vvipia&layout=compact&theme=tokyonight"/>
+<h4>Backend</h4>
+<img src="https://skillicons.dev/icons?i=java,kotlin,spring,hibernate,gradle&theme=dark"/>
+
+<h4>Database</h4>
+<img src="https://skillicons.dev/icons?i=mysql,redis&theme=dark"/>
+
+<h4>Infrastructure & CI/CD</h4>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,terraform,nginx&theme=dark"/>
+
+<h4>Monitoring</h4>
+<img src="https://skillicons.dev/icons?i=grafana,prometheus&theme=dark"/>
+
+<h4>Tools</h4>
+<img src="https://skillicons.dev/icons?i=git,github,idea,postman&theme=dark"/>
+
+<br/>
+<br/>
+
+<!-- Links -->
+<h2>🔗 Links</h2>
+
+<a href="https://vvipia.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://vip-it.tistory.com/">
+  <img src="https://img.shields.io/badge/Tistory-EB531F?style=for-the-badge&logo=tistory&logoColor=white"/>
+</a>
+
+<br/>
+<br/>
+
+<!-- Contributions -->
+<h2>🌱 Contributions</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vvipia/vvipia/output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vvipia/vvipia/output/pacman-contribution-graph.svg"/>
+  <img width="100%" alt="Contribution Graph" src="https://raw.githubusercontent.com/vvipia/vvipia/output/pacman-contribution-graph.svg"/>
+</picture>
+
+<br/>
+<br/>
+
+<!-- Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:2563EB&height=120&section=footer"/>
 
 </div>
